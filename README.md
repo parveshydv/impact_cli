@@ -115,6 +115,11 @@ java -jar target/impact-cli-1.0.0.jar --help
 
 ---
 
+## Screenshot
+
+![CLI Output](screenshots/cli-output.png)
+---
+
 ### Version Command
 
 ```bash
